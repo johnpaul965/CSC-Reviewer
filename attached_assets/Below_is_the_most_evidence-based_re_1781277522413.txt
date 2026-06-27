@@ -1,0 +1,156 @@
+Below is the most evidence-based reverse-engineering I can give from the official CSC scope plus recurring reviewer/examinee patterns. The current CSE-PPT structure is clear from CSC’s 2026 announcement: the Professional level is 170 items total with 150 test-proper items plus 20 EDQ, 3 hours 10 minutes; the Subprofessional level is 165 total with 145 test-proper items plus 20 EDQ, 2 hours 40 minutes. The official scope is: General Information, Verbal Ability, Analytical Ability, Clerical Ability for Subprofessional, and Numerical Ability. Passing is 80.00. ([csc.gov.ph][1])
+
+The strongest pattern from public reviewer materials and examinee discussions is very consistent: General Information keeps circling back to the 1987 Constitution, RA 6713, peace and human rights, and environment; English keeps centering on vocabulary, grammar/error recognition, sentence completion, paragraph organization, and reading comprehension; Math keeps repeating basic operations, number series, and word problems; and Analytical keeps repeating analogy, logic/syllogism, assumptions/conclusions, and data interpretation. Reddit and YouTube reviewer snippets keep saying basically the same thing. ([TOPNOTCHER PH][2])
+
+## My confidence model
+
+**HIGH CONFIDENCE**
+
+* Constitution basics: branches, powers, Bill of Rights, citizenship, suffrage, accountability, and state principles. This is directly inside official scope and heavily repeated by reviewers/examinees. ([csc.gov.ph][3])
+* RA 6713: norms of conduct, duties of public officials, public interest, professionalism, responsiveness, nationalism/patriotism, commitment to democracy, simple living, and the 15-working-day response rule. ([Lawphil][4])
+* English vocabulary, sentence completion, error recognition, sentence structure, paragraph organization, reading comprehension. ([csc.gov.ph][3])
+* Math basics: fractions, decimals, percent, ratio/proportion, number sequences, and standard word problems. ([csc.gov.ph][3])
+* Analytical items on the Professional level: analogy, symbolic logic, assumptions/conclusions, data interpretation. ([csc.gov.ph][3])
+
+**MEDIUM CONFIDENCE**
+
+* Environment management and protection: pollution, waste, conservation, sustainable use, climate/environmental responsibility, and basic environmental concepts. It is official scope, but reviewer chatter is less specific than for Constitution/RA 6713. ([csc.gov.ph][3])
+* Peace and human rights: dignity, equality, non-discrimination, basic rights concepts, and peace-building language. Official scope is fixed; question wording is less predictable. ([csc.gov.ph][3])
+* Data interpretation in the Analytical section: tables, simple charts, and multi-step inference. Officially included and widely represented in reviewer content, but usually fewer items than verbal/math basics. ([csc.gov.ph][3])
+* Clerical ability for Subprofessional: filing/alphabetizing and spelling. This is explicit in scope, but only for Subprofessional. ([csc.gov.ph][3])
+
+**LOW CONFIDENCE**
+
+* Current events, obscure world geography, and trivia-style facts. These show up in anecdotal reports, but they are not part of the official 2026 scope, so I would not overinvest there. ([csc.gov.ph][3])
+* Advanced algebra, trigonometry, or “hard math.” Examinee reports mention them occasionally, but the official scope still points to basic numerical reasoning rather than high-school advanced math as the core. ([csc.gov.ph][3])
+
+## Most likely question types
+
+**English**
+
+* Synonym/meaning from context.
+* Best word to complete a sentence.
+* Find the error in a sentence.
+* Choose the correct sentence structure.
+* Arrange sentences into the best paragraph order.
+* Main idea, inference, and detail questions from short passages. ([csc.gov.ph][3])
+
+**Math**
+
+* Fraction/decimal/percent operations.
+* Ratio and proportion.
+* Rate, work, and age word problems.
+* Number sequence.
+* Simple multi-step word problems with no calculator. ([csc.gov.ph][3])
+
+**Analytical**
+
+* Word analogy.
+* Conditional logic and syllogism-style reasoning.
+* Assumptions and valid conclusions.
+* Data from tables/charts.
+* Pattern completion and abstract reasoning. ([csc.gov.ph][3])
+
+**General Information**
+
+* Philippine Constitution basics.
+* RA 6713 articles/norms/duties.
+* Peace and human rights concepts.
+* Environment management and protection. ([csc.gov.ph][3])
+
+## What reviewers and examinees keep overrepresenting
+
+The same topics are overrepresented again and again in public reviewers and anecdotal posts: Constitution, RA 6713, environment, peace/human rights, vocabulary, grammar, analogy, number sequence, and word problems. That is not random noise; it is exactly what the official scope would predict, and it is the center of mass of the review ecosystem. ([csc.gov.ph][3])
+
+The official pass rates also show why this exam punishes weak breadth: CSC reported 17.20% pass rate in March 2024, 14.57% in March 2025, and 15.14% for the Professional level in August 2025. That means the exam is not about one hard section; it is about not bleeding points across many easy-to-medium items. ([csc.gov.ph][5])
+
+## Exam prediction engine, by subject
+
+**Verbal Ability**
+Most likely format: a short sentence or passage, then pick the best word, best correction, best order, or best answer. The highest-yield traps are subject-verb agreement, pronoun reference, verb tense, modifiers, parallelism, and awkward/double-negative wording. Confidence: very high. ([csc.gov.ph][3])
+
+**Numerical Ability**
+Most likely format: straightforward arithmetic under time pressure. Expect fractions, percentages, ratio/proportion, sequences, and everyday word problems more than abstract algebra. Confidence: very high. ([csc.gov.ph][3])
+
+**Analytical Ability**
+Most likely format: analogy chains, if-then logic, conclusion validity, and small tables/graphs. Confidence: very high for Professional, not applicable to Subprofessional. ([csc.gov.ph][3])
+
+**General Information**
+Most likely format: direct factual or principle-based questions from Constitution and RA 6713, then a smaller slice on peace/human rights and environment. Confidence: high. ([csc.gov.ph][3])
+
+## Master study guide, ranked
+
+1. Constitution + RA 6713: highest return per hour.
+2. Grammar + sentence correction + reading comprehension.
+3. Basic math fluency + number sequences + word problems.
+4. Logic/analogy/data interpretation.
+5. Environment + peace/human rights.
+6. Current events only after the above. ([csc.gov.ph][3])
+
+## High-probability question bank samples
+
+### General Information
+
+1. Which principle under RA 6713 requires public officials to put public interest above personal interest?
+2. Which article of the 1987 Constitution contains the Bill of Rights?
+3. Which branch of government has the power to interpret the law?
+4. Which norm under RA 6713 refers to acting promptly and courteously on public requests?
+5. What is the meaning of “simple living” under RA 6713?
+6. What is the 15-working-day response rule in RA 6713 about?
+7. Which state policy emphasizes civilian authority over the military?
+8. Which constitutional principle states that sovereignty resides in the people?
+9. What is the basic idea of due process?
+10. What is the main purpose of environment management and protection?
+    These are likely because they come straight from the official scope and are the exact kinds of items repeated in reviewers. ([csc.gov.ph][3])
+
+### English
+
+1. Best synonym of a common word in context.
+2. Best word to complete a sentence with a logical connector.
+3. Identify the sentence with a subject-verb agreement error.
+4. Choose the correctly rewritten sentence.
+5. Put four sentences into the best paragraph order.
+6. Choose the main idea of a short passage.
+7. Infer the author’s tone or purpose.
+8. Identify a pronoun reference error.
+9. Spot a modifier mistake.
+10. Choose the sentence with parallel structure.
+    These match the official verbal subtopics and the most repeated reviewer patterns. ([csc.gov.ph][3])
+
+### Math
+
+1. Fraction addition/subtraction with unlike denominators.
+2. Percent increase/decrease.
+3. Ratio and proportion.
+4. Average speed or distance.
+5. Age word problem.
+6. Work-rate problem.
+7. Number sequence.
+8. Simple interest.
+9. Basic division with remainders.
+10. Multi-step word problem using decimals and percentages.
+    These are the most durable numerical patterns in reviewers and examinee reports. ([csc.gov.ph][3])
+
+### Analytical
+
+1. Word analogy: part-to-whole, cause-effect, function, tool-use.
+2. Statement-conclusion validity.
+3. If-then logic.
+4. Syllogism with “all/some/no.”
+5. Symbolic sequence completion.
+6. Data table interpretation.
+7. Odd-one-out pattern.
+8. Pair analogy.
+9. Implicit assumption.
+10. Simple abstract pattern recognition.
+    These map directly to the official analytical scope and reviewer content. ([csc.gov.ph][3])
+
+## Bottom line
+
+If the exam were tomorrow, the safest prediction is this: the paper would still heavily reward mastery of Constitution + RA 6713, basic English correction/comprehension, basic arithmetic/word problems, and Professional-level logic/analogy/data interpretation. Anything beyond that is secondary. That is the pattern supported by official CSC scope plus repeated public reviewer/examinee signals. ([csc.gov.ph][3])
+
+[1]: https://csc.gov.ph/phocadownload/userupload/erpo/advisories/2026/ExamAdvisory_2026_02_School%20Assignment%20Impt%20Reminders%20for%2008%20March%202026%20CSE-PPT%20Sgd.pdf?utm_source=chatgpt.com "Examination Advisory No. 02 , s. 2026"
+[2]: https://topnotcher.ph/csc-civil-service-exam-reviewer/ "Civil Service Exam Reviewer for June 2026 CSE-PPT"
+[3]: https://csc.gov.ph/phocadownload/userupload/erpo/announcements/2026/ExamAnn_2026_03_Conduct%20of%2009%20Aug%202026%20CSE-PPT_orig%20signed.pdf "Examination Announcement No"
+[4]: https://lawphil.net/statutes/repacts/ra1989/ra_6713_1989.html?utm_source=chatgpt.com "R.A. 6713"
+[5]: https://csc.gov.ph/csc-releases-results-of-3-march-career-service-exam "CSC releases results of 3 March career service exam"

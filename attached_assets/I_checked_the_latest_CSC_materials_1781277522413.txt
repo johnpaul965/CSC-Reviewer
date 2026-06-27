@@ -1,0 +1,86 @@
+I checked the latest CSC materials first. For the 09 August 2026 CSE-PPT, CSC’s official announcement says the exam covers General Information, Verbal Ability, Numerical Ability, Analytical Ability, and Clerical Ability; the detailed scope includes Philippine Constitution, RA 6713, peace and human rights issues, environment management and protection, word meaning, sentence completion, error recognition, sentence structure, paragraph organization, reading comprehension, basic operations, number sequence, word problems, word analogy, symbolic logic/abstract reasoning, assumptions/conclusions, data interpretation, filing, and spelling. CSC also says it does not endorse any review center or reviewer, and the passing grade is 80.00. ([csc.gov.ph][1])
+
+The rank below is a synthesis, not an official blueprint: I weighted official CSC scope most heavily, then increased priority for topics that repeatedly show up in public reviewer materials, mock tests, Reddit passers’ advice, and YouTube reviewer content. The strongest recurring themes are English fundamentals, basic math, logic/analogy, and the Constitution/RA 6713/general-information block. ([www.slideshare.net][2])
+
+## Top 50 topics to master first
+
+### High confidence
+
+1. **Word meaning / synonyms / antonyms** — Highest return because CSC explicitly tests word meaning, and public reviewers repeatedly center vocabulary drills. **High.** 
+2. **Sentence completion / context clues** — A core verbal item type in CSC’s scope and a staple of mock reviewers. **High.** 
+3. **Error recognition** — Explicitly listed by CSC and repeatedly mentioned in reviewer sets. **High.** 
+4. **Sentence structure / grammar rules** — Officially tested; Reddit passers repeatedly say grammar is worth reviewing. **High.** 
+5. **Paragraph organization** — Frequently reported as one of the hardest verbal items because of time pressure. **High.** 
+6. **Reading comprehension** — Officially included and repeatedly flagged in passers’ comments as time-consuming. **High.** 
+7. **Basic operations** — Explicit CSC numerical coverage and the foundation of most math items. **High.** 
+8. **Percentages** — Repeated across numerical reviewer content and Reddit advice, especially in ratio/percentage word problems. **High.** ([YouTube][3])
+9. **Ratios and proportions** — A common solver topic in public reviewers and Reddit advice. **High.** ([Reddit][4])
+10. **Word problems** — Officially listed; public comments say the exam often leans on applied math instead of advanced theory. **High.** 
+11. **Number sequence / number patterns** — Explicitly in CSC’s numerical scope and repeatedly taught in reviewer videos. **High.** 
+12. **Word analogy** — Explicit CSC analytical item type and one of the most repeated reviewer subjects. **High.** 
+13. **Symbolic logic / abstract reasoning** — Officially named and consistently shown in reviewer content. **High.** 
+14. **Identifying assumptions and drawing conclusions** — Directly listed by CSC and central to logic-style questions. **High.** 
+15. **Data interpretation (charts, tables, graphs)** — Officially included and heavily represented in free reviewers. **High.** 
+16. **Philippine Constitution: structure of government** — Official general-info coverage, and public discussions say the Constitution appears every cycle. **High.** 
+17. **Philippine Constitution: rights and basic provisions** — High-value because many general-info items test basic constitutional facts, not deep doctrine. **High.** 
+18. **RA 6713 norms of conduct** — Directly in CSC scope; official law text highlights commitment to public interest, professionalism, justness and sincerity, political neutrality, responsiveness, nationalism/patriotism, democracy, and simple living. **High.** 
+19. **RA 6713 prohibited acts / ethics scenarios** — Frequently asked in reviewer content because they are easy to turn into multiple-choice scenarios. **High.** ([TOPNOTCHER PH][5])
+20. **Peace and human rights issues and concepts** — Officially listed by CSC and frequently included in general-info reviewers. **High.** 
+
+### Medium confidence
+
+21. **Subject-verb agreement** — A common grammar trap inside error recognition and sentence structure items. **Medium.** 
+22. **Pronoun reference / antecedents** — Fits the official grammar scope and often appears in sentence correction sets. **Medium.** 
+23. **Verb tense consistency** — A recurring grammar weakness in reviewer practice. **Medium.** ([www.slideshare.net][2])
+24. **Modifiers and sentence clarity** — Common in error recognition because they are easy to disguise in short choices. **Medium.** 
+25. **Prepositions, articles, and conjunctions** — Low-cost grammar points that often decide sentence-completion items. **Medium.** ([www.slideshare.net][2])
+26. **Filipino-to-English verbal equivalents** — Helpful because CSC verbal ability is in English and Filipino. **Medium.** 
+27. **Reading comprehension main idea and inference** — Public review advice repeatedly says long passages and inference questions consume time. **Medium.** ([Reddit][6])
+28. **Reading comprehension detail-scanning** — A fast-score area if you can locate exact lines quickly. **Medium.** 
+29. **Fractions, decimals, and percentage conversion** — Strongly implied by numerical reviewer sets and age/ratio math advice. **Medium.** ([YouTube][7])
+30. **Algebraic equations with one unknown** — Not named by CSC, but common in word-problem practice sets and useful for many applied items. **Medium.** 
+31. **Age problems** — Repeated heavily in review content and Reddit advice as a standard easy-to-practice format. **Medium.** ([YouTube][8])
+32. **Work-rate and speed-distance-time problems** — Common in applied math reviewer sets, even if the CSC scope stays broad. **Medium.** ([Reddit][9])
+33. **Profit/loss, discount, and simple interest** — Frequent in generic civil-service math prep, though less directly signposted by CSC. **Medium.** ([Reddit][9])
+34. **Average / mean / weighted average** — Shows up in chart/table interpretation and numerical practice sets. **Medium.** ([Reddit][10])
+35. **Government branches and constitutional commissions** — Good return because general-info questions often pivot to who does what in government. **Medium.** ([Lawphil][11])
+
+### Lower confidence
+
+36. **Current events and newly enacted laws** — Some reviewers emphasize this, but it is less stable and harder to forecast than fixed-law questions. **Low.** ([TOPNOTCHER PH][5])
+37. **Philippine history and culture** — Common in reviewer descriptions, but not as firmly isolated in CSC’s own wording as the core law topics. **Low.** ([YouTube][12])
+38. **National symbols and civic facts** — Often bundled into general-info question banks, but frequency varies by reviewer set. **Low.** ([TOPNOTCHER PH][5])
+39. **Environment-management details** — Officially present, but public materials vary a lot on the exact subtopics. **Low.** 
+40. **Human-rights terminology and social-justice concepts** — Officially covered, though question style is less predictable. **Low.** 
+41. **Spelling** — Officially in the clerical block, especially relevant for subprofessional-level prep. **Low.** 
+42. **Filing / alphabetical order** — Official clerical scope, but only a subset of examinees will see it as a major weakness. **Low.** 
+43. **Graph and chart reading speed** — Useful, but usually covered as part of broader data interpretation rather than a separate tested “topic.” **Low.** ([www.slideshare.net][2])
+44. **Basic science facts** — Shows up in some examinee recollections, but I would not overweight it without seeing it in your own practice data. **Low.** ([Reddit][13])
+45. **Tax, budget, and public finance basics** — Occasionally appears in civics-style questions, but not strongly signposted by CSC’s core scope. **Low.** ([Lawphil][11])
+46. **Local government / administrative structure** — Can appear under general information, though frequency is less consistent than Constitution/RA 6713. **Low.** ([TOPNOTCHER PH][5])
+47. **Ethical scenario questions** — Important, but the exact wording is difficult to forecast, so practice broad principles rather than memorize one-liners. **Low.** ([csc.gov.ph][14])
+48. **Long mixed-review timed sets** — Not a content topic, but a major score lever because passers repeatedly cite time pressure as the real obstacle. **Low.** ([Reddit][6])
+49. **Trap-answer awareness** — Many reviewer posts mention close distractors; this is more of a test skill than a content area. **Low.** ([TOPNOTCHER PH][5])
+50. **Guessing strategy / not leaving blanks** — Public passers repeatedly advise this, but it is only useful after content mastery. **Low.** ([Reddit][15])
+
+## What the evidence says to study first
+
+Your fastest score gains are most likely to come from vocabulary, grammar/error recognition, reading comprehension, basic math, percentages/ratios/word problems, logic/analogy, and the fixed-law general-information block on the Constitution and RA 6713. That pattern is consistent across CSC’s official scope, official law text, and repeated public reviewer and passer discussions. 
+
+Send your answers to a first diagnostic quiz, and I’ll rank your weak spots, recalculate priorities, and generate the next set of questions against those weaknesses.
+
+[1]: https://csc.gov.ph/phocadownload/userupload/erpo/announcements/2026/ExamAnn_2026_03_Conduct%20of%2009%20Aug%202026%20CSE-PPT_orig%20signed.pdf "Examination Announcement No"
+[2]: https://www.slideshare.net/slideshow/cse-complete-reviewer-2020pdf/263538373 "CSE Complete Reviewer 2020.pdf"
+[3]: https://www.youtube.com/watch?v=oZMvYC8wGtU&utm_source=chatgpt.com "Civil Service Exam Reviewer 2025 | Numerical Reasoning"
+[4]: https://www.reddit.com/r/AccountingPH/comments/145o1uk/civil_service_exam/?utm_source=chatgpt.com "CIVIL SERVICE EXAM : r/AccountingPH"
+[5]: https://topnotcher.ph/general-information-reviewer/ "General Information Reviewer - TOPNOTCHER PH"
+[6]: https://www.reddit.com/r/Philippines/comments/6hmwor/how_hard_is_the_civil_service_exam_professional/?utm_source=chatgpt.com "How hard is the Civil Service Exam Professional level?"
+[7]: https://www.youtube.com/playlist?list=PL88eWltTZcUaD2ixeVaOF_iMY3qkiH4SY&utm_source=chatgpt.com "CIVIL SERVICE EXAM REVIEWER"
+[8]: https://www.youtube.com/watch?v=FZmZUaet3Ig&utm_source=chatgpt.com "Solving Age Problems - Civil Service Exam"
+[9]: https://www.reddit.com/r/CivilService_PH/?utm_source=chatgpt.com "r/CivilService_PH"
+[10]: https://www.reddit.com/r/Philippines/comments/1ggfgih/civil_service_exam_tips/?utm_source=chatgpt.com "Civil Service Exam Tips : r/Philippines"
+[11]: https://lawphil.net/consti/cons1987.html "1987 Philippine Constitution - The LawPhil Project"
+[12]: https://www.youtube.com/watch?v=ZwofTwgzkXY&utm_source=chatgpt.com "CSE Reviewer 2026: General Information 100 Questions"
+[13]: https://www.reddit.com/r/Philippines/comments/5s147o/civil_service_exam_passers_of_reddit_ph/?utm_source=chatgpt.com "Civil Service Exam passers of Reddit Ph : r/Philippines"
+[14]: https://www.csc.gov.ph/phocadownload/userupload/irmo/government%20issuances/RA6713/RA6713.pdf "Microsoft Word - RA6713.docx"
+[15]: https://www.reddit.com/r/adultingph/comments/1018n8f/civil_service_exam/?utm_source=chatgpt.com "Civil Service Exam : r/adultingph"

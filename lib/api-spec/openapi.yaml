@@ -1,0 +1,738 @@
+openapi: 3.1.0
+info:
+  title: Api
+  version: 0.1.0
+  description: CSE Intelligence System API
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+  - name: questions
+  - name: topics
+  - name: reviewer
+  - name: studyplan
+  - name: exam
+  - name: stats
+paths:
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+
+  /questions:
+    get:
+      operationId: listQuestions
+      tags: [questions]
+      parameters:
+        - name: subject
+          in: query
+          schema:
+            type: string
+        - name: topic
+          in: query
+          schema:
+            type: string
+        - name: difficulty
+          in: query
+          schema:
+            type: string
+        - name: search
+          in: query
+          schema:
+            type: string
+        - name: limit
+          in: query
+          schema:
+            type: integer
+        - name: offset
+          in: query
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: List of questions
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/QuestionListResponse"
+    post:
+      operationId: createQuestion
+      tags: [questions]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/QuestionInput"
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Question"
+
+  /questions/{id}:
+    get:
+      operationId: getQuestion
+      tags: [questions]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Question
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Question"
+
+  /topics:
+    get:
+      operationId: listTopics
+      tags: [topics]
+      parameters:
+        - name: subject
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Topics
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Topic"
+
+  /topics/frequency-analysis:
+    get:
+      operationId: getFrequencyAnalysis
+      tags: [topics]
+      responses:
+        "200":
+          description: Frequency analysis
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/FrequencyAnalysis"
+
+  /reviewer/{subject}:
+    get:
+      operationId: getReviewer
+      tags: [reviewer]
+      parameters:
+        - name: subject
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Reviewer items
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/ReviewerItem"
+
+  /study-plans:
+    get:
+      operationId: listStudyPlans
+      tags: [studyplan]
+      responses:
+        "200":
+          description: Study plans
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/StudyPlan"
+
+  /study-plans/{duration}:
+    get:
+      operationId: getStudyPlan
+      tags: [studyplan]
+      parameters:
+        - name: duration
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Study plan
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StudyPlan"
+
+  /exam/generate:
+    post:
+      operationId: generateExam
+      tags: [exam]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ExamConfig"
+      responses:
+        "200":
+          description: Generated exam
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Exam"
+
+  /exam/adaptive:
+    post:
+      operationId: generateAdaptiveExam
+      tags: [exam]
+      summary: Generate an adaptive drill targeting weak topics
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/AdaptiveExamConfig"
+      responses:
+        "200":
+          description: Adaptive exam
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Exam"
+
+  /exam/submit:
+    post:
+      operationId: submitExam
+      tags: [exam]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ExamSubmission"
+      responses:
+        "200":
+          description: Exam results
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ExamResult"
+
+  /exam/history:
+    get:
+      operationId: getExamHistory
+      tags: [exam]
+      summary: Get past exam results
+      responses:
+        "200":
+          description: Past exam results
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/ExamHistoryItem"
+
+  /stats/dashboard:
+    get:
+      operationId: getDashboardStats
+      tags: [stats]
+      responses:
+        "200":
+          description: Dashboard statistics
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DashboardStats"
+
+  /stats/subject-breakdown:
+    get:
+      operationId: getSubjectBreakdown
+      tags: [stats]
+      responses:
+        "200":
+          description: Subject breakdown
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/SubjectBreakdown"
+
+  /stats/high-yield-topics:
+    get:
+      operationId: getHighYieldTopics
+      tags: [stats]
+      responses:
+        "200":
+          description: High yield topics
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Topic"
+
+  /stats/weakness:
+    get:
+      operationId: getWeaknessProfile
+      tags: [stats]
+      summary: Get weakness profile from historical exam performance
+      responses:
+        "200":
+          description: Weakness profile
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WeaknessProfile"
+
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      required: [status]
+      properties:
+        status:
+          type: string
+
+    Question:
+      type: object
+      required: [id, subject, topic, text, choices, answer, explanation, difficulty, confidenceLevel, examRelevance]
+      properties:
+        id:
+          type: integer
+        subject:
+          type: string
+        topic:
+          type: string
+        text:
+          type: string
+        choices:
+          type: array
+          items:
+            type: string
+        answer:
+          type: string
+        explanation:
+          type: string
+        difficulty:
+          type: string
+        confidenceLevel:
+          type: string
+        examRelevance:
+          type: number
+        source:
+          type: ["string", "null"]
+        commonTraps:
+          type: ["string", "null"]
+        fastSolution:
+          type: ["string", "null"]
+
+    QuestionInput:
+      type: object
+      required: [subject, topic, text, choices, answer, explanation, difficulty]
+      properties:
+        subject:
+          type: string
+        topic:
+          type: string
+        text:
+          type: string
+        choices:
+          type: array
+          items:
+            type: string
+        answer:
+          type: string
+        explanation:
+          type: string
+        difficulty:
+          type: string
+        confidenceLevel:
+          type: string
+        examRelevance:
+          type: number
+        source:
+          type: string
+        commonTraps:
+          type: string
+        fastSolution:
+          type: string
+
+    QuestionListResponse:
+      type: object
+      required: [questions, total]
+      properties:
+        questions:
+          type: array
+          items:
+            $ref: "#/components/schemas/Question"
+        total:
+          type: integer
+
+    Topic:
+      type: object
+      required: [id, name, subject, frequency, recurrenceRate, importanceScore, examRelevance, confidenceLevel]
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        subject:
+          type: string
+        frequency:
+          type: integer
+        recurrenceRate:
+          type: number
+        importanceScore:
+          type: number
+        examRelevance:
+          type: number
+        confidenceLevel:
+          type: string
+
+    FrequencyAnalysis:
+      type: object
+      required: [questionTypes, mathFormulas, grammarConcepts, logicStructures, governmentTopics, constitutionTopics]
+      properties:
+        questionTypes:
+          type: array
+          items:
+            $ref: "#/components/schemas/FrequencyItem"
+        mathFormulas:
+          type: array
+          items:
+            $ref: "#/components/schemas/FrequencyItem"
+        grammarConcepts:
+          type: array
+          items:
+            $ref: "#/components/schemas/FrequencyItem"
+        logicStructures:
+          type: array
+          items:
+            $ref: "#/components/schemas/FrequencyItem"
+        governmentTopics:
+          type: array
+          items:
+            $ref: "#/components/schemas/FrequencyItem"
+        constitutionTopics:
+          type: array
+          items:
+            $ref: "#/components/schemas/FrequencyItem"
+
+    FrequencyItem:
+      type: object
+      required: [name, frequency, recurrenceRate, importanceScore, estimatedExamRelevance, confidenceLevel]
+      properties:
+        name:
+          type: string
+        frequency:
+          type: integer
+        recurrenceRate:
+          type: number
+        importanceScore:
+          type: number
+        estimatedExamRelevance:
+          type: number
+        confidenceLevel:
+          type: string
+
+    ReviewerItem:
+      type: object
+      required: [rank, subject, title, content, whyItMatters, likelihoodOfAppearance, difficulty, commonTraps, fastSolutionStrategy]
+      properties:
+        rank:
+          type: integer
+        subject:
+          type: string
+        title:
+          type: string
+        content:
+          type: string
+        whyItMatters:
+          type: string
+        likelihoodOfAppearance:
+          type: number
+        difficulty:
+          type: string
+        commonTraps:
+          type: string
+        fastSolutionStrategy:
+          type: string
+
+    StudyPlan:
+      type: object
+      required: [duration, title, description, schedule, highYieldTopics, passingStrategy]
+      properties:
+        duration:
+          type: integer
+        title:
+          type: string
+        description:
+          type: string
+        schedule:
+          type: array
+          items:
+            $ref: "#/components/schemas/StudyDay"
+        highYieldTopics:
+          type: array
+          items:
+            type: string
+        passingStrategy:
+          type: string
+
+    StudyDay:
+      type: object
+      required: [day, focus, topics, estimatedHours, activities]
+      properties:
+        day:
+          type: integer
+        focus:
+          type: string
+        topics:
+          type: array
+          items:
+            type: string
+        estimatedHours:
+          type: number
+        activities:
+          type: array
+          items:
+            type: string
+
+    ExamConfig:
+      type: object
+      required: [numQuestions]
+      properties:
+        numQuestions:
+          type: integer
+        subjects:
+          type: array
+          items:
+            type: string
+        difficulty:
+          type: string
+        timeLimit:
+          type: integer
+        mode:
+          type: string
+          description: "standard | official_170 | quick_50"
+
+    AdaptiveExamConfig:
+      type: object
+      required: [weakTopics]
+      properties:
+        weakTopics:
+          type: array
+          items:
+            type: string
+        numQuestions:
+          type: integer
+        timeLimit:
+          type: integer
+
+    Exam:
+      type: object
+      required: [id, questions, timeLimit, createdAt]
+      properties:
+        id:
+          type: string
+        questions:
+          type: array
+          items:
+            $ref: "#/components/schemas/Question"
+        timeLimit:
+          type: integer
+        createdAt:
+          type: string
+
+    ExamSubmission:
+      type: object
+      required: [examId, answers]
+      properties:
+        examId:
+          type: string
+        answers:
+          type: array
+          items:
+            $ref: "#/components/schemas/ExamAnswer"
+        timeTaken:
+          type: integer
+
+    ExamAnswer:
+      type: object
+      required: [questionId, selectedAnswer]
+      properties:
+        questionId:
+          type: integer
+        selectedAnswer:
+          type: string
+
+    ExamResult:
+      type: object
+      required: [examId, score, percentage, passed, totalQuestions, correctAnswers, subjectBreakdown, weakTopics, review]
+      properties:
+        examId:
+          type: string
+        score:
+          type: integer
+        percentage:
+          type: number
+        passed:
+          type: boolean
+        totalQuestions:
+          type: integer
+        correctAnswers:
+          type: integer
+        subjectBreakdown:
+          type: array
+          items:
+            $ref: "#/components/schemas/SubjectScore"
+        weakTopics:
+          type: array
+          items:
+            $ref: "#/components/schemas/WeakTopic"
+        review:
+          type: array
+          items:
+            $ref: "#/components/schemas/QuestionReview"
+
+    WeakTopic:
+      type: object
+      required: [topic, subject, correct, total, percentage]
+      properties:
+        topic:
+          type: string
+        subject:
+          type: string
+        correct:
+          type: integer
+        total:
+          type: integer
+        percentage:
+          type: number
+
+    SubjectScore:
+      type: object
+      required: [subject, correct, total, percentage]
+      properties:
+        subject:
+          type: string
+        correct:
+          type: integer
+        total:
+          type: integer
+        percentage:
+          type: number
+
+    QuestionReview:
+      type: object
+      required: [questionId, correct, selectedAnswer, correctAnswer, explanation]
+      properties:
+        questionId:
+          type: integer
+        correct:
+          type: boolean
+        selectedAnswer:
+          type: string
+        correctAnswer:
+          type: string
+        explanation:
+          type: string
+
+    ExamHistoryItem:
+      type: object
+      required: [id, examId, totalQuestions, correctAnswers, percentage, passed, createdAt]
+      properties:
+        id:
+          type: integer
+        examId:
+          type: string
+        totalQuestions:
+          type: integer
+        correctAnswers:
+          type: integer
+        percentage:
+          type: number
+        passed:
+          type: string
+        createdAt:
+          type: string
+
+    WeaknessProfile:
+      type: object
+      required: [weakTopics, strongTopics, overallAverage, totalExamsTaken, recommendation]
+      properties:
+        weakTopics:
+          type: array
+          items:
+            $ref: "#/components/schemas/WeakTopic"
+        strongTopics:
+          type: array
+          items:
+            $ref: "#/components/schemas/WeakTopic"
+        overallAverage:
+          type: number
+        totalExamsTaken:
+          type: integer
+        recommendation:
+          type: string
+
+    DashboardStats:
+      type: object
+      required: [totalQuestions, totalTopics, highConfidenceTopics, subjectCounts, avgExamRelevance, passingRate, officialExamItems, officialTimeMinutes]
+      properties:
+        totalQuestions:
+          type: integer
+        totalTopics:
+          type: integer
+        highConfidenceTopics:
+          type: integer
+        subjectCounts:
+          type: object
+          additionalProperties:
+            type: integer
+        avgExamRelevance:
+          type: number
+        passingRate:
+          type: number
+        officialExamItems:
+          type: integer
+        officialTimeMinutes:
+          type: integer
+
+    SubjectBreakdown:
+      type: object
+      required: [subject, questionCount, topicCount, avgImportance, topTopics]
+      properties:
+        subject:
+          type: string
+        questionCount:
+          type: integer
+        topicCount:
+          type: integer
+        avgImportance:
+          type: number
+        topTopics:
+          type: array
+          items:
+            type: string
